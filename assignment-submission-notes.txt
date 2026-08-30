@@ -1,0 +1,17 @@
+Assignment completed with:
+- Java + Selenium + TestNG automation framework using the Page Object Model
+- 10 sample automated tests covering form loading, field entry, dropdowns, file upload, checkboxes, date picker interaction, and validation flows
+- Extent report integration for readable test summaries and HTML output
+- Organized automation assets under `automation/`, including `test-data/` and `test-output/`
+- Performance testing artifacts under `performance/jmeter/`
+- Manual test cases and performance scenario documentation included in `automation/test-data/`
+
+Performance testing tool justification:
+- Selected Apache JMeter because it is a proven, open-source performance testing tool with strong support for HTTP and web applications.
+- JMeter is widely adopted in enterprise and academic environments, making it a solid choice for load testing a web form workflow.
+- Compared to alternatives like k6 or Artillery, JMeter provides a GUI-friendly test plan format, rich reporting, and easy project-level sharing, which is useful for assignment delivery and fast review.
+- JMeter also supports both GUI and CLI execution, so the performance assets can be used by testers and developers without additional scripting frameworks.
+
+How to run:
+- Functional automation: use `run-tests.bat` from the repository root, or execute `mvn test` inside `automation/` once Maven is installed.
+- Performance artifacts: open the JMeter plans in `performance/jmeter/` and execute them with JMeter.
