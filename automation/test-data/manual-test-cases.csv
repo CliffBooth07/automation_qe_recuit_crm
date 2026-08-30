@@ -1,0 +1,11 @@
+Test Case ID,Title,Preconditions,Steps,Expected Result,Priority
+TC01,Validate Practice Form loads,User opens browser,Open DemoQA Practice Form page,Form is displayed with fields,High
+TC02,Enter text and number fields,User is on form page,Enter first name, last name, email, and mobile number,Fields accept values and remain populated,High
+TC03,Select dropdown and multi-select values,User is on form page,Select state and city and choose a subject,Values are selected correctly,High
+TC04,Upload image,User is on form page,Upload a valid image file,File name is shown in the upload control,High
+TC05,Submit form,All required fields are filled,Click Submit,Success modal appears,High
+TC06,Validate empty mandatory fields,User is on form page,Leave required fields empty and click submit,Validation errors are shown,Medium
+TC07,Validate invalid email format,User is on form page,Enter invalid email and submit,Email validation error is shown,Medium
+TC08,Validate phone number length,User is on form page,Enter a phone number with less than 10 digits,Phone validation error is shown,Medium
+TC09,Validate checkbox selection,User is on form page,Select sports hobby checkbox,Checkbox becomes checked,Medium
+TC10,Validate date picker interaction,User is on form page,Open date picker and select a date,Selected date appears in the field,Medium

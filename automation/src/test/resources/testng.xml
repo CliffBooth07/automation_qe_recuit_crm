@@ -1,0 +1,8 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Recruit CRM SDET Assignment Suite">
+    <test name="Practice Form Automation Tests">
+        <classes>
+            <class name="com.example.tests.PracticeFormTest"/>
+        </classes>
+    </test>
+</suite>

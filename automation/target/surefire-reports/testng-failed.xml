@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Recruit CRM SDET Assignment Suite]" guice-stage="DEVELOPMENT" verbose="0">
+  <test thread-count="5" name="Practice Form Automation Tests(failed)" verbose="0">
+    <classes>
+      <class name="com.example.tests.DemoSiteTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="shouldClickDownloadButton"/>
+          <include name="setupSuite"/>
+          <include name="setupMethod"/>
+          <include name="shouldHandleFileUpload"/>
+          <include name="shouldToggleCheckbox"/>
+          <include name="shouldFillFormAndSubmit"/>
+          <include name="tearDownSuite"/>
+          <include name="shouldHandleDropdownSelection"/>
+        </methods>
+      </class> <!-- com.example.tests.DemoSiteTest -->
+    </classes>
+  </test> <!-- Practice Form Automation Tests(failed) -->
+</suite> <!-- Failed suite [Recruit CRM SDET Assignment Suite] -->

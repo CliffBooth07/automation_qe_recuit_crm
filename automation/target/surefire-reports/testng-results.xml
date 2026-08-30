@@ -1,0 +1,281 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="10" passed="10" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-08-08T15:26:30 IST" name="Recruit CRM SDET Assignment Suite" finished-at="2026-08-08T15:32:53 IST" duration-ms="382825">
+    <groups>
+    </groups>
+    <test started-at="2026-08-08T15:26:30 IST" name="Practice Form Automation Tests" finished-at="2026-08-08T15:32:53 IST" duration-ms="382825">
+      <class name="com.example.tests.PracticeFormTest">
+        <test-method is-config="true" signature="setupSuite()[pri:0, instance:com.example.tests.PracticeFormTest@5c5eefef]" started-at="2026-08-08T15:26:30 IST" name="setupSuite" finished-at="2026-08-08T15:26:30 IST" duration-ms="234" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupSuite -->
+        <test-method is-config="true" signature="setupMethod(java.lang.reflect.Method)[pri:0, instance:com.example.tests.PracticeFormTest@5c5eefef]" started-at="2026-08-08T15:26:30 IST" name="setupMethod" finished-at="2026-08-08T15:26:33 IST" duration-ms="2614" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.example.tests.PracticeFormTest.tc01_validatePracticeFormLoads()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupMethod -->
+        <test-method signature="tc01_validatePracticeFormLoads()[pri:1, instance:com.example.tests.PracticeFormTest@5c5eefef]" started-at="2026-08-08T15:26:33 IST" name="tc01_validatePracticeFormLoads" finished-at="2026-08-08T15:26:36 IST" duration-ms="2644" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc01_validatePracticeFormLoads -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.example.tests.PracticeFormTest@5c5eefef]" started-at="2026-08-08T15:26:36 IST" name="tearDown" finished-at="2026-08-08T15:26:36 IST" duration-ms="241" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=tc01_validatePracticeFormLoads status=SUCCESS method=PracticeFormTest.tc01_validatePracticeFormLoads()[pri:1, instance:com.example.tests.PracticeFormTest@5c5eefef] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setupMethod(java.lang.reflect.Method)[pri:0, instance:com.example.tests.PracticeFormTest@5c5eefef]" started-at="2026-08-08T15:26:36 IST" name="setupMethod" finished-at="2026-08-08T15:26:37 IST" duration-ms="1118" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.example.tests.PracticeFormTest.tc02_enterTextAndNumberFields()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupMethod -->
+        <test-method signature="tc02_enterTextAndNumberFields()[pri:2, instance:com.example.tests.PracticeFormTest@5c5eefef]" started-at="2026-08-08T15:26:37 IST" name="tc02_enterTextAndNumberFields" finished-at="2026-08-08T15:26:40 IST" duration-ms="3500" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc02_enterTextAndNumberFields -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.example.tests.PracticeFormTest@5c5eefef]" started-at="2026-08-08T15:26:40 IST" name="tearDown" finished-at="2026-08-08T15:26:41 IST" duration-ms="234" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=tc02_enterTextAndNumberFields status=SUCCESS method=PracticeFormTest.tc02_enterTextAndNumberFields()[pri:2, instance:com.example.tests.PracticeFormTest@5c5eefef] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setupMethod(java.lang.reflect.Method)[pri:0, instance:com.example.tests.PracticeFormTest@5c5eefef]" started-at="2026-08-08T15:26:41 IST" name="setupMethod" finished-at="2026-08-08T15:26:42 IST" duration-ms="1177" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.example.tests.PracticeFormTest.tc03_selectDropdownAndSubject()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupMethod -->
+        <test-method signature="tc03_selectDropdownAndSubject()[pri:3, instance:com.example.tests.PracticeFormTest@5c5eefef]" started-at="2026-08-08T15:26:42 IST" name="tc03_selectDropdownAndSubject" finished-at="2026-08-08T15:29:10 IST" duration-ms="148504" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc03_selectDropdownAndSubject -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.example.tests.PracticeFormTest@5c5eefef]" started-at="2026-08-08T15:29:10 IST" name="tearDown" finished-at="2026-08-08T15:29:11 IST" duration-ms="482" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=tc03_selectDropdownAndSubject status=SUCCESS method=PracticeFormTest.tc03_selectDropdownAndSubject()[pri:3, instance:com.example.tests.PracticeFormTest@5c5eefef] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setupMethod(java.lang.reflect.Method)[pri:0, instance:com.example.tests.PracticeFormTest@5c5eefef]" started-at="2026-08-08T15:29:11 IST" name="setupMethod" finished-at="2026-08-08T15:29:12 IST" duration-ms="1156" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.example.tests.PracticeFormTest.tc04_uploadImage()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupMethod -->
+        <test-method signature="tc04_uploadImage()[pri:4, instance:com.example.tests.PracticeFormTest@5c5eefef]" started-at="2026-08-08T15:29:12 IST" name="tc04_uploadImage" finished-at="2026-08-08T15:29:18 IST" duration-ms="5519" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc04_uploadImage -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.example.tests.PracticeFormTest@5c5eefef]" started-at="2026-08-08T15:29:18 IST" name="tearDown" finished-at="2026-08-08T15:29:18 IST" duration-ms="194" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=tc04_uploadImage status=SUCCESS method=PracticeFormTest.tc04_uploadImage()[pri:4, instance:com.example.tests.PracticeFormTest@5c5eefef] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setupMethod(java.lang.reflect.Method)[pri:0, instance:com.example.tests.PracticeFormTest@5c5eefef]" started-at="2026-08-08T15:29:18 IST" name="setupMethod" finished-at="2026-08-08T15:29:19 IST" duration-ms="1158" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.example.tests.PracticeFormTest.tc05_submitFormSuccessfully()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupMethod -->
+        <test-method signature="tc05_submitFormSuccessfully()[pri:5, instance:com.example.tests.PracticeFormTest@5c5eefef]" started-at="2026-08-08T15:29:19 IST" name="tc05_submitFormSuccessfully" finished-at="2026-08-08T15:31:49 IST" duration-ms="150187" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc05_submitFormSuccessfully -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.example.tests.PracticeFormTest@5c5eefef]" started-at="2026-08-08T15:31:49 IST" name="tearDown" finished-at="2026-08-08T15:31:50 IST" duration-ms="533" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=tc05_submitFormSuccessfully status=SUCCESS method=PracticeFormTest.tc05_submitFormSuccessfully()[pri:5, instance:com.example.tests.PracticeFormTest@5c5eefef] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setupMethod(java.lang.reflect.Method)[pri:0, instance:com.example.tests.PracticeFormTest@5c5eefef]" started-at="2026-08-08T15:31:50 IST" name="setupMethod" finished-at="2026-08-08T15:31:51 IST" duration-ms="1458" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.example.tests.PracticeFormTest.tc06_validateEmptyMandatoryFields()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupMethod -->
+        <test-method signature="tc06_validateEmptyMandatoryFields()[pri:6, instance:com.example.tests.PracticeFormTest@5c5eefef]" started-at="2026-08-08T15:31:51 IST" name="tc06_validateEmptyMandatoryFields" finished-at="2026-08-08T15:32:15 IST" duration-ms="23454" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc06_validateEmptyMandatoryFields -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.example.tests.PracticeFormTest@5c5eefef]" started-at="2026-08-08T15:32:15 IST" name="tearDown" finished-at="2026-08-08T15:32:15 IST" duration-ms="516" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=tc06_validateEmptyMandatoryFields status=SUCCESS method=PracticeFormTest.tc06_validateEmptyMandatoryFields()[pri:6, instance:com.example.tests.PracticeFormTest@5c5eefef] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setupMethod(java.lang.reflect.Method)[pri:0, instance:com.example.tests.PracticeFormTest@5c5eefef]" started-at="2026-08-08T15:32:15 IST" name="setupMethod" finished-at="2026-08-08T15:32:16 IST" duration-ms="1085" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.example.tests.PracticeFormTest.tc07_validateInvalidEmailFormat()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupMethod -->
+        <test-method signature="tc07_validateInvalidEmailFormat()[pri:7, instance:com.example.tests.PracticeFormTest@5c5eefef]" started-at="2026-08-08T15:32:16 IST" name="tc07_validateInvalidEmailFormat" finished-at="2026-08-08T15:32:39 IST" duration-ms="23205" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc07_validateInvalidEmailFormat -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.example.tests.PracticeFormTest@5c5eefef]" started-at="2026-08-08T15:32:39 IST" name="tearDown" finished-at="2026-08-08T15:32:40 IST" duration-ms="517" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=tc07_validateInvalidEmailFormat status=SUCCESS method=PracticeFormTest.tc07_validateInvalidEmailFormat()[pri:7, instance:com.example.tests.PracticeFormTest@5c5eefef] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setupMethod(java.lang.reflect.Method)[pri:0, instance:com.example.tests.PracticeFormTest@5c5eefef]" started-at="2026-08-08T15:32:40 IST" name="setupMethod" finished-at="2026-08-08T15:32:41 IST" duration-ms="1160" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.example.tests.PracticeFormTest.tc08_validatePhoneNumberLength()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupMethod -->
+        <test-method signature="tc08_validatePhoneNumberLength()[pri:8, instance:com.example.tests.PracticeFormTest@5c5eefef]" started-at="2026-08-08T15:32:41 IST" name="tc08_validatePhoneNumberLength" finished-at="2026-08-08T15:32:44 IST" duration-ms="2778" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc08_validatePhoneNumberLength -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.example.tests.PracticeFormTest@5c5eefef]" started-at="2026-08-08T15:32:44 IST" name="tearDown" finished-at="2026-08-08T15:32:44 IST" duration-ms="220" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=tc08_validatePhoneNumberLength status=SUCCESS method=PracticeFormTest.tc08_validatePhoneNumberLength()[pri:8, instance:com.example.tests.PracticeFormTest@5c5eefef] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setupMethod(java.lang.reflect.Method)[pri:0, instance:com.example.tests.PracticeFormTest@5c5eefef]" started-at="2026-08-08T15:32:44 IST" name="setupMethod" finished-at="2026-08-08T15:32:45 IST" duration-ms="1139" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.example.tests.PracticeFormTest.tc09_validateCheckboxSelection()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupMethod -->
+        <test-method signature="tc09_validateCheckboxSelection()[pri:9, instance:com.example.tests.PracticeFormTest@5c5eefef]" started-at="2026-08-08T15:32:45 IST" name="tc09_validateCheckboxSelection" finished-at="2026-08-08T15:32:48 IST" duration-ms="2875" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc09_validateCheckboxSelection -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.example.tests.PracticeFormTest@5c5eefef]" started-at="2026-08-08T15:32:48 IST" name="tearDown" finished-at="2026-08-08T15:32:48 IST" duration-ms="187" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=tc09_validateCheckboxSelection status=SUCCESS method=PracticeFormTest.tc09_validateCheckboxSelection()[pri:9, instance:com.example.tests.PracticeFormTest@5c5eefef] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setupMethod(java.lang.reflect.Method)[pri:0, instance:com.example.tests.PracticeFormTest@5c5eefef]" started-at="2026-08-08T15:32:48 IST" name="setupMethod" finished-at="2026-08-08T15:32:50 IST" duration-ms="2158" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.example.tests.PracticeFormTest.tc10_validateDatePickerInteraction()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupMethod -->
+        <test-method signature="tc10_validateDatePickerInteraction()[pri:10, instance:com.example.tests.PracticeFormTest@5c5eefef]" started-at="2026-08-08T15:32:50 IST" name="tc10_validateDatePickerInteraction" finished-at="2026-08-08T15:32:53 IST" duration-ms="2558" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc10_validateDatePickerInteraction -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.example.tests.PracticeFormTest@5c5eefef]" started-at="2026-08-08T15:32:53 IST" name="tearDown" finished-at="2026-08-08T15:32:53 IST" duration-ms="205" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=tc10_validateDatePickerInteraction status=SUCCESS method=PracticeFormTest.tc10_validateDatePickerInteraction()[pri:10, instance:com.example.tests.PracticeFormTest@5c5eefef] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="tearDownSuite()[pri:0, instance:com.example.tests.PracticeFormTest@5c5eefef]" started-at="2026-08-08T15:32:53 IST" name="tearDownSuite" finished-at="2026-08-08T15:32:54 IST" duration-ms="406" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownSuite -->
+      </class> <!-- com.example.tests.PracticeFormTest -->
+    </test> <!-- Practice Form Automation Tests -->
+  </suite> <!-- Recruit CRM SDET Assignment Suite -->
+</testng-results>
